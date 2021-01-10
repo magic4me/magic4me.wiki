@@ -6,4 +6,6 @@
 </p>
 
 **Це список статей, курсів які ми знайшли на просторах інтернету.**
-<br><br><br><br>
+<br><br>
+<a href="https://youtube.com/channel/UCxr0ZbcSZ3um0qQRhgByw1w"><img src="https://simpleicons.org/icons/youtube.svg" alt="Magic4Me" width="40" height="40"></a>
+<br><br>
